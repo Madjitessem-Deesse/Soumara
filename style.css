@@ -1,0 +1,4 @@
+/* Défilement fluide pour les liens de saut */
+html {
+    scroll-behavior: smooth;
+}

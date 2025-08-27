@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soumara - Restaurant Libanais</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'soumara-brown': '#6A3E2A',
+                        'soumara-orange': '#D48C45',
+                        'soumara-cream': '#F8F1E7',
+                        'soumara-dark': '#2E282A',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-soumara-cream text-soumara-dark font-sans">
+
+    <header class="bg-soumara-cream sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#accueil" class="text-3xl font-bold text-soumara-brown">Soumara</a>
+            
+            <button id="mobile-menu-button" class="lg:hidden text-soumara-dark p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-soumara-dark" aria-label="Ouvrir le menu">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-4 6h4"></path>
+                </svg>
+            </button>
+            
+            <nav id="main-nav" class="hidden lg:flex lg:flex-row space-x-8 text-lg font-medium">
+                <a href="#accueil" class="hover:text-soumara-orange transition duration-300">Accueil</a>
+                <a href="#menu" class="hover:text-soumara-orange transition duration-300">Menu</a>
+                <a href="#galerie" class="hover:text-soumara-orange transition duration-300">Galerie</a>
+                <a href="#contact" class="hover:text-soumara-orange transition duration-300">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="accueil" class="relative bg-cover bg-center min-h-[80vh] flex items-center justify-center p-8 text-center" style="background-image: url('images/Gemini_Generated_Image_sw4c8rsw4c8rsw4c.png');">
+            <div class="absolute inset-0 bg-soumara-dark bg-opacity-50"></div>
+            <div class="relative max-w-2xl text-white">
+                <h1 class="text-5xl md:text-6xl font-bold mb-4">Bienvenue au Soumara</h1>
+                <p class="text-xl md:text-2xl font-light mb-8">Découvrez les saveurs authentiques du Liban dans un cadre chaleureux et convivial.</p>
+                <a href="#menu" class="inline-block bg-soumara-orange hover:bg-soumara-orange/90 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300">Découvrez notre Menu</a>
+            </div>
+        </section>
+
+        <section id="menu" class="py-16 bg-soumara-cream">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-12 text-soumara-dark">Notre Menu</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105">
+                        <img src="images/feature-box-bg-3.jpg" alt="Assortiment de mezzes libanais colorés." class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-soumara-brown">Assiette de Mezzes</h3>
+                            <p class="text-sm text-gray-600">Houmous, Labné, Moutabbal, Falafels et Taboulé.</p>
+                            <span class="block mt-4 text-xl font-bold text-soumara-orange">18000f</span>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105">
+                        <img src="images/event-02.jpg" alt="Kafta grillée servie avec des légumes frais." class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-soumara-brown">Kafta Grillée</h3>
+                            <p class="text-sm text-gray-600">Viande hachée d'agneau et de bœuf aux épices, grillée à la perfection.</p>
+                            <span class="block mt-4 text-xl font-bold text-soumara-orange">2200f</span>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-transform duration-300 hover:scale-105">
+                        <img src="images/feature-box-bg.jpg" alt="Riz farci aux herbes dans des feuilles de vigne." class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold text-soumara-brown">Feuilles de Vigne</h3>
+                            <p class="text-sm text-gray-600">Riz et légumes assaisonnés enroulés dans de fines feuilles de vigne.</p>
+                            <span class="block mt-4 text-xl font-bold text-soumara-orange">1500f</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galerie" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-12 text-soumara-dark">Galerie</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <img src="images/about-2.jpg" alt="Intérieur chaleureux du restaurant Soumara." class="w-full h-auto rounded-lg object-cover aspect-video">
+                    <img src="images/product-decorate.jpg" alt="Plat de grillades libanaises." class="w-full h-auto rounded-lg object-cover aspect-video">
+                    <img src="images/menu-slider-dessert.png" alt="Détail d'un plat de falafels." class="w-full h-auto rounded-lg object-cover aspect-video">
+                    <img src="images/reservation-showcase.png" alt="Salle de restaurant décorée dans un style oriental." class="w-full h-auto rounded-lg object-cover aspect-video">
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-16 bg-soumara-orange/10">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-12 text-soumara-dark">Contact & Réservations</h2>
+                <div class="flex flex-col md:flex-row gap-8 items-center md:items-start">
+                    <form class="bg-white p-8 rounded-xl shadow-lg flex-1 w-full max-w-md">
+                        <div class="mb-4">
+                            <label for="name" class="block text-gray-700 font-medium mb-2">Nom Complet</label>
+                            <input type="text" id="name" name="name" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-soumara-orange" aria-label="Votre nom complet">
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Adresse Email</label>
+                            <input type="email" id="email" name="email" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-soumara-orange" aria-label="Votre adresse email">
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                            <textarea id="message" name="message" rows="4" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-soumara-orange" aria-label="Votre message"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-soumara-brown text-white font-bold py-3 px-6 rounded-full hover:bg-soumara-brown/90 transition duration-300">Envoyer le Message</button>
+                    </form>
+                    
+                    <div class="flex-1 w-full max-w-md">
+                        <div class="text-lg mb-6">
+                            <p><strong>Adresse:</strong> 123 Rue de la Saveur, Moundou, Tchad</p>
+                            <p><strong>Téléphone:</strong> +235 66 12 34 56</p>
+                            <p><strong>Email:</strong> contact@soumara.com</p>
+                        </div>
+                        <div class="w-full h-64 bg-gray-300 rounded-lg overflow-hidden">
+                            <img src="https://placehold.co/600x400/6A3E2A/F8F1E7?text=Carte+du+restaurant" alt="Carte de la localisation du restaurant Soumara." class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-soumara-dark text-soumara-cream py-8 text-center">
+        <div class="container mx-auto px-4">
+            <p>&copy; 2025 Soumara. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
